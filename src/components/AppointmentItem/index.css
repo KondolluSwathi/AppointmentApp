@@ -1,0 +1,40 @@
+.appointment-item-container {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #b5b7c4;
+  padding: 10px;
+  border-radius: 8px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
+
+.title-star-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-bottom: 0px;
+}
+
+.appointment {
+  color: #171f46;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.date {
+  color: #b5b7c4;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.star-image {
+  height: 20px;
+  width: 20px;
+}
+
+.button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  outline: none;
+}
